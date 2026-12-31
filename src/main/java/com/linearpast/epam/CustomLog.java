@@ -17,7 +17,6 @@ import java.util.logging.*;
 import java.util.stream.Stream;
 import java.util.zip.GZIPOutputStream;
 
-@OnlyIn(Dist.DEDICATED_SERVER)
 public class CustomLog {
 	public static Logger LOGGER = Logger.getLogger(CustomLog.class.getName());
 	public static void init() {
